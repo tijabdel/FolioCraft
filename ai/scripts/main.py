@@ -16,6 +16,12 @@ app = FastAPI(
     lifespan=lifespan
 )
 
+<<<<<<< HEAD
+# Load model once when API starts
+model, tokenizer, device = load_model()
+
+=======
+>>>>>>> 7d8d9ad21b525cb7b456eecd3cff6a35f9a28f0f
 class PredictionRequest(BaseModel):
     text: str
 

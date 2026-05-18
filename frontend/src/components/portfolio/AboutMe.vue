@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, onMounted, watch } from 'vue';
+import { ref, computed, nextTick, onMounted, watch } from 'vue';
 import api from '@/services/api';
 import { useAuthStore } from '@/stores/auth';
 import Card from '@/components/common/Card.vue';
@@ -21,8 +21,13 @@ const editText = ref('');
 const editorTextarea = ref(null);
 const saving = ref(false);
 
+<<<<<<< HEAD
+const TRUNCATE_LEN = 300;
+const MAX_EDIT_LEN = 1200;
+=======
 const TRUNCATE_LEN = 200;
 const MAX_EDIT_LEN = 500;
+>>>>>>> 7d8d9ad21b525cb7b456eecd3cff6a35f9a28f0f
 
 const isTruncated = computed(() => !!about.value && about.value.length > TRUNCATE_LEN);
 const displayText = computed(() => {
@@ -91,6 +96,7 @@ function resizeEditorTextarea() {
 function openEdit() {
   editText.value = about.value || '';
   isEditing.value = true;
+  nextTick(resizeEditorTextarea);
 }
 
 function closeEdit() {
@@ -126,6 +132,9 @@ async function saveEdit() {
 
 onMounted(fetchAbout);
 watch(() => props.userId, () => fetchAbout());
+watch(editText, () => {
+  if (isEditing.value) nextTick(resizeEditorTextarea);
+});
 </script>
 
 <template>
@@ -136,11 +145,15 @@ watch(() => props.userId, () => fetchAbout());
       </div>
 
       <div class="about-me">
+<<<<<<< HEAD
+        <Transition name="pop-up" mode="out-in">
+=======
         <Transition
           name="pop-up"
           mode="out-in"
           @after-enter="resizeEditorTextarea"
         >
+>>>>>>> 7d8d9ad21b525cb7b456eecd3cff6a35f9a28f0f
           <div v-if="isEditing" class="inline-editor">
             <textarea
               ref="editorTextarea"

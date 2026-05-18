@@ -120,6 +120,13 @@ onUnmounted(releasePreviewURL);
 
 <style scoped>
 .drop-zone {
+<<<<<<< HEAD
+  border: 1.5px dashed rgba(var(--color-primary-rgb), 0.18);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  text-align: center;
+  background: rgba(var(--color-surface-rgb), 0.32);
+=======
   display: grid;
   grid-template-columns: 8rem minmax(0, 1fr);
   align-items: center;
@@ -138,6 +145,7 @@ onUnmounted(releasePreviewURL);
     border-color var(--transition-fast),
     box-shadow var(--transition-fast),
     transform var(--transition-fast);
+>>>>>>> 7d8d9ad21b525cb7b456eecd3cff6a35f9a28f0f
 }
 
 .drop-zone:hover,
