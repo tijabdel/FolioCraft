@@ -65,6 +65,28 @@ My main responsibilities and technical contributions included:
 - Troubleshooting infrastructure, networking, containerization, and deployment issues.
 - Documenting infrastructure architecture and deployment procedures to facilitate team collaboration.
 
+## 📸 Project Screenshots
+
+### Multi-VM Infrastructure Architecture
+
+Dedicated virtual machines for application, database, monitoring and AI services, with network isolation and infrastructure automation.
+
+<img width="1280" height="825" alt="1790255289358" src="https://github.com/user-attachments/assets/3e28c169-6809-4fc4-91d0-73af4cf0ac1d" />
+
+### Infrastructure Monitoring with Prometheus & Grafana
+
+Centralized monitoring of virtual machines and Docker containers using Prometheus, Grafana, Node Exporter and cAdvisor.
+
+<img width="800" height="833" alt="1790255289334" src="https://github.com/user-attachments/assets/6b7976ed-5626-4f88-a5f3-d1442cb38da0" />
+
+
+### Application Homepage
+
+A collaborative web platform allowing students to create and showcase their digital portfolios.
+
+<img width="1280" height="613" alt="1796379824266" src="https://github.com/user-attachments/assets/ca240463-c602-4b8f-bc72-5bd0947d1601" />
+
+
 ## 🚀 Deployment & Setup
 
 ### Prerequisites
